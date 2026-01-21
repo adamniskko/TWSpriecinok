@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulárik</title>
+  <link rel="stylesheet" href="bruh.css">
+</head>
+<body>
+  <header>
+    <img src="logo.jpg" alt="logo" class="logo">
+</header>
+  <div class="container">
+    <h1>Kontaktný formulár</h1>
+    <form class="formular">
+      
+      <label>Meno a priezvisko:</label>
+      <input type="text" required>
+
+      <label>Heslo:</label>
+      <input type="password" minlength="8" required>
+
+      <label>E-mail:</label>
+      <input type="email" placeholder="example@gmail.com" required>
+
+      <label>Tel. číslo:</label>
+      <input type="tel" placeholder="+421 900 123 456">
+
+      <label>Dátum narodenia:</label>
+      <input type="date">
+
+      <label>Napíš niečo o sebe:</label>
+      <textarea placeholder="Sem niečo napíšte..." rows="4"></textarea>
+
+      <div class="btn-row">
+        <button type="submit" class="submit-btn">Odoslať</button>
+        <button type="button" class="back-btn" onclick="window.location.href='polrocnezadanie.html'">Späť</button>
+      </div>
+
+    </form>
+  </div>
+</body>
+</html>
+
